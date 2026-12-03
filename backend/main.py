@@ -7,7 +7,7 @@ arquivo existe apenas para o comando continuar simples:
 """
 from __future__ import annotations
 
-from api_certificados_coding.backend.app.main import app
+from app.main import app
 
 __all__ = ["app"]
 
