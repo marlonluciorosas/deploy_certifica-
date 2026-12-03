@@ -23,8 +23,8 @@ from __future__ import annotations
 
 import pytest
 
-from app.database.session import get_connection
-from app.services.access_control import ROLE_PERMISSIONS, Permission
+from api_certificados_coding.backend.app.database.session import get_connection
+from api_certificados_coding.backend.app.services.access_control import ROLE_PERMISSIONS, Permission
 
 from .conftest import API, novo_evento
 
@@ -168,7 +168,7 @@ def test_endpoint_matriz_e_publico(client, banco_limpo):
 
 def test_seed_grava_no_banco_a_mesma_matriz_do_codigo(banco_limpo):
     """O seed lê o access_control.py, então o banco e a API não divergem."""
-    from app.database.seed import populate_database
+    from api_certificados_coding.backend.app.database.seed import populate_database
 
     populate_database(force=True)
     connection = get_connection()

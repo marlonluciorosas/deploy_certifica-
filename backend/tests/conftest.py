@@ -30,8 +30,8 @@ os.environ["EVENTOS_PASSWORD_ITERATIONS"] = "1000"  # hash mais leve = testes r√
 import pytest  # noqa: E402
 from fastapi.testclient import TestClient  # noqa: E402
 
-from app.database.session import clear_database, init_db  # noqa: E402
-from app.main import app  # noqa: E402
+from api_certificados_coding.backend.app.database.session import clear_database, init_db  # noqa: E402
+from api_certificados_coding.backend.app.main import app  # noqa: E402
 from app.services import user_service  # noqa: E402
 
 API = "/api/v1"

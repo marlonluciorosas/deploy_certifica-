@@ -9,7 +9,7 @@ execução a partir da raiz do projeto.
 """
 from __future__ import annotations
 
-from app.database.seed import main
+from api_certificados_coding.backend.app.database.seed import main
 
 if __name__ == "__main__":
     main()

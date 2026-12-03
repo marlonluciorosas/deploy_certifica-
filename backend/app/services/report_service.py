@@ -3,7 +3,7 @@ from __future__ import annotations
 
 from ..database.converters import now_utc
 from ..database.session import get_connection
-from ..services.errors import ForbiddenError, NotFoundError
+from .errors import ForbiddenError, NotFoundError
 from ..repositories import user_repository
 
 

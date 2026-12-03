@@ -8,7 +8,8 @@ from __future__ import annotations
 
 from fastapi import APIRouter
 
-from .routers import auth, cursos, dashboard, eventos, inscricoes, relatorios, usuarios
+from .routers import auth, cursos, dashboard, eventos, inscricoes, usuarios
+from .routers import relatorios
 
 api_router = APIRouter()
 

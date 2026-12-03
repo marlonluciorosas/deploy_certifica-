@@ -1,6 +1,6 @@
 """Camada de serviços: é aqui que ficam as regras de negócio."""
 
-from . import (
+from .....backend.app.services import (
     auth_service,
     course_service,
     dashboard_service,

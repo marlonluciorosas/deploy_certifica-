@@ -5,7 +5,7 @@ confirmar a identidade de quem fez a requisição.
 """
 from __future__ import annotations
 
-from app.core.security import create_access_token
+from api_certificados_coding.backend.app.core.security import create_access_token
 
 from .conftest import API, SENHA_PADRAO
 

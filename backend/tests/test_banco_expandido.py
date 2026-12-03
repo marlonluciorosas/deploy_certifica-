@@ -1,7 +1,7 @@
 from __future__ import annotations
 
-from app.database.session import get_connection, init_db
-from app.repositories.catalog_repository import catalog_metrics, event_insights
+from api_certificados_coding.backend.app.database.session import get_connection, init_db
+from api_certificados_coding.backend.app.repositories.catalog_repository import catalog_metrics, event_insights
 
 
 def test_expanded_schema_is_available():

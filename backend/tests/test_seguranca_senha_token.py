@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import unittest
 
-from app.core.security import (
+from api_certificados_coding.backend.app.core.security import (
     TokenError,
     create_access_token,
     decode_access_token,

@@ -9,6 +9,7 @@ registra o tratador de erros de negócio e liga os routers.
 from __future__ import annotations
 
 from contextlib import asynccontextmanager
+import os
 from typing import AsyncIterator
 
 from fastapi import FastAPI, Request
@@ -91,6 +92,13 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:3000",
         "http://127.0.0.1:3000",
+        *(
+            origin.strip()
+            if origin.strip().startswith(("http://", "https://"))
+            else f"https://{origin.strip()}"
+            for origin in os.getenv("EVENTOS_CORS_ORIGIN", "").split(",")
+            if origin.strip()
+        ),
     ],
     allow_credentials=True,
     allow_methods=["*"],

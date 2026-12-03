@@ -1,7 +1,7 @@
 from __future__ import annotations
 
-from app.core.security import create_access_token, decode_access_token, peek_token_claims
-from app.services.access_control import Permission, permissions_for
+from api_certificados_coding.backend.app.core.security import create_access_token, decode_access_token, peek_token_claims
+from api_certificados_coding.backend.app.services.access_control import Permission, permissions_for
 
 
 def test_jwt_contains_unique_jti_and_is_decodable():

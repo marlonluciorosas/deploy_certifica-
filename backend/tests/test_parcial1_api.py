@@ -8,7 +8,7 @@ from __future__ import annotations
 from datetime import datetime, timedelta, timezone
 
 from .base import UTC, ApiTestCase
-from app.database.session import get_connection
+from api_certificados_coding.backend.app.database.session import get_connection
 
 
 class InformacoesTests(ApiTestCase):

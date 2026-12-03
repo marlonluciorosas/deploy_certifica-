@@ -15,10 +15,10 @@ from typing import Optional
 
 from fastapi.testclient import TestClient
 
-from app.core.security import create_access_token
-from app.database.session import clear_database, init_db
-from app.main import app
-from app.schemas.user import UserRead
+from api_certificados_coding.backend.app.core.security import create_access_token
+from api_certificados_coding.backend.app.database.session import clear_database, init_db
+from api_certificados_coding.backend.app.main import app
+from api_certificados_coding.backend.app.schemas.user import UserRead
 from app.services import user_service
 
 UTC = timezone.utc

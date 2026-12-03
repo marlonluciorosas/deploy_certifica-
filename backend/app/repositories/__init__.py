@@ -1,6 +1,6 @@
 """Camada de repositórios: somente SQL, sem regra de negócio."""
 
-from . import (
+from .....backend.app.repositories import (
     course_repository,
     event_repository,
     registration_repository,

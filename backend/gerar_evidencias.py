@@ -32,8 +32,8 @@ os.environ["EVENTOS_PASSWORD_ITERATIONS"] = "1000"
 
 from fastapi.testclient import TestClient  # noqa: E402
 
-from app.database.seed import populate_database  # noqa: E402
-from app.main import app  # noqa: E402
+from api_certificados_coding.backend.app.database.seed import populate_database  # noqa: E402
+from api_certificados_coding.backend.app.main import app  # noqa: E402
 
 API = "/api/v1"
 
